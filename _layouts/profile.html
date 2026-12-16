@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}Kianoush Arshi{% if page.tab == 'Home' %} · Applied Cryptography at HKUST{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:image" content="{{ '/assets/arshi/persepolis.webp' | absolute_url }}">
+  <link rel="icon" href="/assets/arshi/rosette.svg">
+  <link rel="stylesheet" href="/assets/arshi/site.css">
+  {% if page.tab == 'Home' %}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Kianoush Arshi","alternateName":"کیانوش عرشی","url":"https://noushkia.github.io/","affiliation":{"@type":"CollegeOrUniversity","name":"Hong Kong University of Science and Technology"},"alumniOf":{"@type":"CollegeOrUniversity","name":"University of Tehran"},"sameAs":["https://github.com/noushkia","https://scholar.google.com/citations?user=3kJDVKMAAAAJ"],"knowsAbout":["Applied cryptography","Zero-knowledge proofs","Secure multiparty computation"]}
+  </script>
+  {% endif %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="signature" href="/" aria-label="Kianoush Arshi, home"><img src="/assets/arshi/rosette.svg" width="48" height="48" alt=""><span lang="fa" dir="rtl">کیانوش عرشی</span></a>
+      <button type="button" class="menu" aria-controls="nav" aria-expanded="false">Menu <svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+      <nav id="nav" aria-label="Main">
+        <a href="/" {% if page.tab == 'Home' %}aria-current="page"{% endif %}>Home</a>
+        <a href="/#publications">Publications</a>
+        <a href="/#experience">Experience</a>
+        <a href="/pre-ai/" {% if page.tab == 'Pre-AI' %}aria-current="page"{% endif %}>Pre-AI</a>
+        <a href="/blog/" {% if page.tab == 'Blog' %}aria-current="page"{% endif %}>Blog</a>
+        <a class="button" href="/cv/" {% if page.tab == 'CV' %}aria-current="page"{% endif %}><svg viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6"/></svg>View CV</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">{{ content }}</main>
+  <footer>
+    <div class="wrap"><span>© {{ site.time | date: "%Y" }} Kianoush Arshi</span><a href="mailto:kianoosharshi@gmail.com">kianoosharshi@gmail.com</a><a href="/credits/">Image credits</a></div>
+  </footer>
+  <script>
+    const menu = document.querySelector('.menu');
+    const nav = document.querySelector('nav');
+    function toggle(open) {
+      menu.setAttribute('aria-expanded', open);
+      nav.classList.toggle('open', open);
+    }
+    menu.onclick = () => toggle(!nav.classList.contains('open'));
+    nav.onclick = () => toggle(false);
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && nav.classList.contains('open')) {
+        toggle(false);
+        menu.focus();
+      }
+    });
+  </script>
+</body>
+</html>

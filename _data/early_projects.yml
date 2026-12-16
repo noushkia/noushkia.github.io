@@ -1,0 +1,67 @@
+- title: Tiny EC
+  year: 2024
+  language: Rust
+  repo: tiny_ec_rs
+  revision: e3689ff237c47010f3f902aca5869b6503cb1760
+  description: I used Python’s tinyec library as a starting point for writing elliptic curve arithmetic in Rust. I started with points and curves, then worked my way up to key pairs and Diffie–Hellman key exchange.
+- title: TLSC Inspector
+  year: 2023
+  language: Python · PostgreSQL
+  repo: TLSC
+  description: For our paper on Ethereum congestion, I needed to find smart contracts where timing mattered. I built this inspector to look for time locks in contracts on Ethereum mainnet.
+- title: MEV Watchdog
+  year: 2023
+  language: Python · PostgreSQL
+  repo: MEV-Watchdog
+  description: I wrote an Ethereum block inspector to spot swaps, arbitrage trades, and liquidations. It saves the results in PostgreSQL so I can look up individual transactions later.
+- title: MEV before and after the Ethereum Merge
+  year: 2023
+  language: Python · Jupyter
+  repo: mev-analysis
+  description: I wanted to see how arbitrage and liquidations changed around the Merge. I compared two stretches of roughly 300,000 blocks each, leaving out the volatile period right around the switch.
+- title: Bitcoin experiments
+  year: 2023
+  language: Jupyter
+  repo: CryptoCurrencyCourse
+  description: I measured how often miners found blocks and compared the results with what the math predicted. I also implemented Bitcoin address generation, transactions, and mining for the course.
+- title: Oak
+  year: 2023
+  language: Java · React
+  repo: Oak
+  frontend: Oak-Front
+  description: A market management app for our Internet Engineering course at the University of Tehran. I worked on both the Java backend and the React frontend, including sign-in with GitHub.
+- title: Smart Pot
+  year: 2023
+  language: C++ · Arduino
+  repo: Smart-Pot
+  description: We built a plant watering system that uses temperature and humidity readings to decide when to water. We split the work across three boards and got them talking over Bluetooth.
+- title: Concurrent text formatter
+  year: 2023
+  language: Go
+  repo: Formatter
+  description: I started with a program that formatted a file one line at a time. Then I split the lines among a pool of workers. The fun part was putting the results back in order when the workers finished out of sequence.
+- title: SimpleLOOP compiler
+  year: 2022
+  language: Java
+  repo: SimpleLOOP-Compiler
+  description: I wrote a compiler for a small language called SimpleLOOP.
+- title: Message broker
+  year: 2022
+  language: Go
+  repo: Message-Broker
+  description: A message queue over TCP. Clients can wait for a reply or get on with other work. The tricky part was deciding what to do when messages arrived faster than the workers could handle them.
+- title: A neural network in hardware
+  year: 2022
+  language: Verilog
+  repo: MLP-Verilog
+  description: A multilayer perceptron implemented in Verilog. This was an exercise in thinking about a neural network as a digital circuit.
+- title: Parallel image filtering
+  year: 2021
+  language: C++
+  repo: Parallel-Image-Filtering
+  description: I timed the same filters with and without threads for my operating systems class. In one run, the blur went from about 27 ms to 8 ms. The repository has the timings for each filter.
+- title: Othello
+  year: 2020
+  language: C++
+  repo: Othello-simple-GUI
+  description: One of my earliest projects on GitHub, a version of the board game Othello with a simple graphical interface.

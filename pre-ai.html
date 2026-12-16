@@ -1,0 +1,26 @@
+---
+layout: profile
+title: Pre-AI
+tab: Pre-AI
+permalink: /pre-ai/
+description: Kianoush Arshi’s coding projects from 2020 through 2024, including elliptic curves in Rust, Ethereum MEV analysis, and a neural network in Verilog.
+---
+<div class="wrap inner">
+  <h1>Pre-AI</h1>
+  <p class="intro">Some of my projects from 2020 through 2024. I started with Othello in C++ and ended up writing elliptic curve arithmetic in Rust. And yes, there’s a neural network in here.</p>
+  {% assign years = site.data.early_projects | map: "year" | uniq %}
+  <div class="years" role="navigation" aria-label="Projects by year">
+    {% for year in years %}<a href="#year-{{ year }}">{{ year }}</a>{% endfor %}
+  </div>
+  {% for work in site.data.early_projects %}
+  <article class="row"{% if work.year != previous_year %} id="year-{{ work.year }}"{% endif %}>
+    <div class="venue">{{ work.year }} <small>{{ work.language }}</small></div>
+    <div>
+      <h3><a href="https://github.com/noushkia/{{ work.repo }}{% if work.revision %}/tree/{{ work.revision }}{% endif %}">{{ work.title }}</a></h3>
+      <p>{{ work.description }}</p>
+      {% if work.frontend %}<p><a href="https://github.com/noushkia/{{ work.frontend }}">Frontend source</a></p>{% endif %}
+    </div>
+  </article>
+  {% assign previous_year = work.year %}
+  {% endfor %}
+</div>

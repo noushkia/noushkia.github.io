@@ -1,5 +1,79 @@
 ---
-layout: home
-# articles:
-#   excerpt_type: html
+layout: profile
+tab: Home
 ---
+<div class="hero">
+  <div class="wrap">
+    <div class="bio">
+      <h1>Kianoush Arshi</h1>
+      <p>Hi, I’m Kianoush. I’m an MPhil student in Computer Science at <a href="https://cse.hkust.edu.hk/">HKUST</a>, advised by <a href="https://cse.hkust.edu.hk/~dipapado/">Dimitris Papadopoulos</a>.</p>
+      <p>I study and design cryptographic protocols, from their theoretical foundations to practical implementations. My main interests are in multi-party computation and verifiable computation.</p>
+      <div class="links">
+        <a href="mailto:kianoosharshi@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+        <a href="https://github.com/noushkia"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.8-.25.8-.56v-2.15c-3.24.71-3.92-1.37-3.92-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.41-1.26.74-1.55-2.58-.29-5.3-1.29-5.3-5.76 0-1.27.46-2.31 1.2-3.12-.12-.29-.52-1.48.12-3.08 0 0 .98-.31 3.2 1.19a11.2 11.2 0 0 1 5.84 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.79.12 3.08a4.48 4.48 0 0 1 1.2 3.12c0 4.48-2.72 5.46-5.31 5.75.42.36.79 1.07.79 2.16v3.17c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub</a>
+        <a href="https://scholar.google.com/citations?user=3kJDVKMAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24"><path d="M1 9 12 3l11 6-11 6zM5 11v6q7 6 14 0v-6M22 10v7"/></svg>Google Scholar</a>
+      </div>
+    </div>
+    <img class="landscape" src="/assets/arshi/persepolis.webp" alt="An illustration of Persepolis, with a winged bull at the Gate of All Nations and a golden sun behind the columns." fetchpriority="high">
+  </div>
+</div>
+<div class="band"></div>
+<div class="wrap sections">
+  <section id="publications">
+    <h2>Publications</h2>
+    <article class="row">
+      <div class="venue">IEEE S&amp;P 2027<small>To appear</small></div>
+      <div>
+        <h3><a href="https://zhangyp.web.illinois.edu/publications.html#:~:text=Shorter%20and%20Faster%20Post-Quantum">Shorter and Faster Post-Quantum Secure Scalable Collaborative SNARKs</a></h3>
+        <p>Christodoulos Pappas, <strong>Kianoush Arshi</strong>, Yupeng Zhang, and Dimitrios Papadopoulos</p>
+        <details><summary>About the paper</summary><p>How can several people prove a claim together while keeping their individual inputs private? We worked on making these proofs smaller and faster while retaining post-quantum security.</p></details>
+      </div>
+    </article>
+    <article class="row">
+      <div class="venue">IEEE ICBC 2024</div>
+      <div>
+        <h3><a href="https://doi.org/10.1109/ICBC59979.2024.10634352">Congesting Ethereum after EIP-1559</a></h3>
+        <p><strong>Kianoush Arshi</strong> and Amir Kafshdar Goharshady</p>
+        <details><summary>About the paper</summary>
+          <p>Ethereum’s fee mechanism makes filling a long stretch of blocks expensive. We found two ways congestion could still be profitable and studied the consequences for time-sensitive smart contracts. <a href="https://researchportal.hkust.edu.hk/en/publications/congesting-ethereum-after-eip/">Read the abstract</a></p>
+          <p>I built <a href="https://github.com/noushkia/TLSC">TLSC Inspector</a> to find Ethereum contracts with time locks for this study.</p>
+        </details>
+      </div>
+    </article>
+  </section>
+  <section id="experience">
+    <h2>Experience</h2>
+    <article class="row">
+      <div class="venue">2025 – present<small>Hong Kong</small></div>
+      <div><h3>MPhil research at HKUST</h3>
+      <p>I’m building a scalable oblivious key–value store.</p>
+      <p>I’ve also been a teaching assistant for cryptography and C++ at HKUST, teaching topics like anonymous communication to smart pointers.</p></div>
+    </article>
+    <article class="row">
+      <div class="venue">2023 – 2025<small>Tehran</small></div>
+      <div><h3>Full-stack developer at Aban Prime</h3>
+      <p>As the company’s first employee, I built systems for deposits, withdrawals, and transaction monitoring across four blockchains. I implemented and improved the market making bot of the company. Designed and implemented an admin bot for assisting admins. And many other features.</p></div>
+    </article>
+    <article class="row" id="hkust-internship">
+      <div class="venue">Jul – Dec 2023<small>Hong Kong</small></div>
+      <div><h3>Research intern at HKUST</h3>
+      <p>Prof. Amir Kafshdar Goharshady supervised my internship. We studied whether deliberately congesting Ethereum could still be profitable after EIP-1559. I built <a href="https://github.com/noushkia/TLSC">TLSC Inspector</a> to find smart contracts where a delayed transaction could mean missing a deadline.</p>
+      <p>That work led to my first paper, <a href="https://doi.org/10.1109/ICBC59979.2024.10634352">Congesting Ethereum after EIP-1559</a>, published at IEEE ICBC 2024.</p></div>
+    </article>
+    <article class="row">
+      <div class="venue">2019 – 2024<small>Tehran</small></div>
+      <div><h3>Computer engineering at the University of Tehran</h3>
+      <p>I earned my bachelor’s here, worked as a teaching assistant, and spent a summer at Divar building a platform for data-science workflow management.</p>
+      <p><a href="/pre-ai/">See my early coding projects →</a></p></div>
+    </article>
+  </section>
+  <section id="outside">
+    <h2>Beyond research</h2>
+    <p class="outside">Back in Tehran, I served as director of education at Amirkabir Mountaineering Club (AUT Kouhsaran). I led a team of 12 climbers up Mount Damavand and other high peaks in Iran.</p>
+    <h3>A few glimpses of Iran</h3>
+    <div class="photos">
+      <figure><img src="/assets/arshi/ferdowsi.jpg" loading="lazy" alt="Ferdowsi’s stone mausoleum in Tus"><figcaption>Tomb of Ferdowsi, Tus</figcaption></figure>
+      <figure><img src="/assets/arshi/saadi.jpg" loading="lazy" alt="The tomb of Saadi in Shiraz"><figcaption>Tomb of Saadi, Shiraz</figcaption></figure>
+    </div>
+  </section>
+</div>

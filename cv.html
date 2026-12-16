@@ -1,0 +1,29 @@
+---
+layout: profile
+tab: CV
+title: Curriculum vitae
+permalink: /cv/
+description: Kianoush Arshi’s academic CV, including publications, research experience, teaching, and software engineering.
+---
+<div class="wrap inner">
+  <div class="cv-title">
+    <h1>Curriculum vitae</h1>
+    <a class="button" download href="/assets/arshi/Kianoush_Arshi_CV.pdf">Download PDF ↓</a>
+  </div>
+  <p>Kianoush Arshi · <a href="/assets/arshi/Kianoush_Arshi_CV.pdf">Open PDF in browser</a></p>
+  <div id="pages">
+    <img src="/assets/arshi/cv-1.png" alt="CV page one. Education, publications, research and teaching experience.">
+    <img src="/assets/arshi/cv-2.png" alt="CV page two. Industry experience, awards and languages." loading="lazy">
+  </div>
+  <script>
+    if (navigator.pdfViewerEnabled && matchMedia('(min-width: 760px)').matches) {
+      const viewer = document.createElement('object');
+      viewer.type = 'application/pdf';
+      viewer.data = '/assets/arshi/Kianoush_Arshi_CV.pdf#view=FitH';
+      viewer.setAttribute('aria-label', 'Kianoush Arshi’s academic CV');
+      const pages = document.getElementById('pages');
+      pages.replaceWith(viewer);
+      viewer.append(pages);
+    }
+  </script>
+</div>
